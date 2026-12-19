@@ -42,13 +42,13 @@ Se lo script non trova `pio`, imposta `PIO=/percorso/di/pio`.
 
 ## Installazione
 
-La scrittura **sostituisce il firmware originale e le sue impostazioni**. Puoi usare [esptool-js](https://espressif.github.io/esptool-js/) con Chrome o Edge; alla fine spegni e riaccendi il dispositivo.
+La scrittura **sostituisce il firmware originale e le sue impostazioni**. I file pronti sono nell'[ultima release](https://github.com/ilsalgo/trixie/releases/latest). Puoi usare [esptool-js](https://espressif.github.io/esptool-js/) con Chrome o Edge; alla fine spegni e riaccendi il dispositivo.
 
-| File in `dist/` | Indirizzo | Uso |
+| File | Indirizzo | Uso |
 |---|---|---|
 | `pet-full.bin` | `0x0` | Prima installazione (azzera i progressi) |
 | `pet-aggiornamento.bin` | `0x10000` | Aggiornamento, conserva i progressi |
-| `selftest-full.bin` | `0x0` | Prova di schermo, touch, suono, microfono e batteria (azzera i progressi). Si crea con `-e selftest` e `tools/merge.sh selftest` |
+| `selftest-full.bin` | `0x0` | Prova di schermo, touch, suono, microfono e batteria (azzera i progressi). Per compilarla usa `-e selftest` e `tools/merge.sh selftest` |
 
 ## Personalizzazione
 
@@ -74,3 +74,7 @@ tools/preview.sh      # disegna tutte le espressioni in dist/anteprima.png
 ## Crediti
 
 Grafica con [LovyanGFX](https://github.com/lovyan03/LovyanGFX). Pin e alimentazione da [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32); configurazione audio basata sul driver [esp-bsp](https://github.com/espressif/esp-bsp) di Espressif. Scritto con [Claude Code](https://claude.com/claude-code).
+
+## Licenza
+
+[MIT](LICENSE) per il codice di questo progetto. Le librerie incluse nei file pronti mantengono le proprie licenze.

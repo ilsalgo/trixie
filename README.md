@@ -42,13 +42,13 @@ If the script cannot find `pio`, set `PIO=/path/to/pio`.
 
 ## Install
 
-Flashing **replaces the original firmware and its settings**. You can use [esptool-js](https://espressif.github.io/esptool-js/) in Chrome or Edge, then power the device off and on.
+Flashing **replaces the original firmware and its settings**. Ready-made files are in the [latest release](https://github.com/ilsalgo/trixie/releases/latest). You can use [esptool-js](https://espressif.github.io/esptool-js/) in Chrome or Edge, then power the device off and on.
 
-| File in `dist/` | Address | Use |
+| File | Address | Use |
 |---|---|---|
 | `pet-full.bin` | `0x0` | First install (erases progress) |
 | `pet-aggiornamento.bin` | `0x10000` | Update, keeps progress |
-| `selftest-full.bin` | `0x0` | Hardware test: screen, touch, sound, microphone, battery (erases progress). Build it with `-e selftest` and `tools/merge.sh selftest` |
+| `selftest-full.bin` | `0x0` | Hardware test: screen, touch, sound, microphone, battery (erases progress). To build it, use `-e selftest` and `tools/merge.sh selftest` |
 
 ## Make it yours
 
@@ -74,3 +74,7 @@ tools/preview.sh      # draws every expression to dist/anteprima.png
 ## Credits
 
 Graphics output by [LovyanGFX](https://github.com/lovyan03/LovyanGFX). Pin and power details from [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32); audio codec setup based on Espressif's [esp-bsp](https://github.com/espressif/esp-bsp) driver. Written with [Claude Code](https://claude.com/claude-code).
+
+## License
+
+[MIT](LICENSE) for this project's code. Libraries included in the ready-made files keep their own licenses.
